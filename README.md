@@ -4,6 +4,8 @@
 
 **W**earable · **A**utonomous · **T**imekeeper · **C**onnected · **H**ardware
 
+<img src="docs/images/demo.gif" width="300" alt="WATCH demo">
+
 ![ESP32-S3](https://img.shields.io/badge/MCU-ESP32--S3-E7352C?logo=espressif&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/build-PlatformIO-F5822A?logo=platformio&logoColor=white)
 ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-4.4%20%2B%20Arduino-E7352C?logo=espressif&logoColor=white)
@@ -15,8 +17,6 @@
 ![Blender](https://img.shields.io/badge/3D-Blender-F5792A?logo=blender&logoColor=white)
 ![STL](https://img.shields.io/badge/case-STL%20%C2%B7%20PLA-555555)
 ![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-blue)
-
-<img src="docs/images/demo.gif" width="300" alt="WATCH demo">
 
 </div>
 
