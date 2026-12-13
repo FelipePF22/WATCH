@@ -58,10 +58,10 @@ O código foi pensado para ser **fácil de continuar**: cada tela é uma funçã
 
 | Item | Detalhes |
 |---|---|
-| Placa | JXL **ESP32-S3** com tela redonda 1,28" (versão com TCA6408), flash 16 MB |
+| Placa | JXL **ESP32-S3** com tela redonda 1,28" (versão com TCA6408), flash 16 MB — [comprar](https://pt.aliexpress.com/item/1005007942825679.html) |
 | Tela | IPS 240×240, controlador **GC9A01** (barramento paralelo 8 bits), touch **CST816** |
 | Na placa | RTC PCF85063, IMU QMI8658, carregador BQ25170, regulador TPS63802, LEDs RGB |
-| Bateria | LiPo **602030 · 300 mAh** (6 × 20 × 30 mm), 3,7 V |
+| Bateria | LiPo **602030 · 300 mAh** (6 × 20 × 30 mm), 3,7 V, com proteção (PCM) — [comprar](https://www.mercadolivre.com.br/bateria-37v-300mah-6x20x30mm-c-pcm-1c/p/MLB2126332422) |
 | Conector | JST/MX 1,25 mm 2 pinos (recomendado, para trocar a bateria sem solda) |
 | Case | `hardware/3d/` — base + aro, PLA preto |
 | Pulseira | 22 mm, presa com parafusos M2 nas alças |
@@ -188,10 +188,10 @@ The code is built to be **easy to extend**: each screen is one drawing function,
 
 | Item | Details |
 |---|---|
-| Board | JXL **ESP32-S3** with 1.28" round display (TCA6408 revision), 16 MB flash |
+| Board | JXL **ESP32-S3** with 1.28" round display (TCA6408 revision), 16 MB flash — [buy](https://pt.aliexpress.com/item/1005007942825679.html) |
 | Display | 240×240 IPS, **GC9A01** controller (8-bit parallel bus), **CST816** touch |
 | On board | PCF85063 RTC, QMI8658 IMU, BQ25170 charger, TPS63802 regulator, RGB LEDs |
-| Battery | LiPo **602030 · 300 mAh** (6 × 20 × 30 mm), 3.7 V |
+| Battery | LiPo **602030 · 300 mAh** (6 × 20 × 30 mm), 3.7 V, with protection circuit (PCM) — [buy](https://www.mercadolivre.com.br/bateria-37v-300mah-6x20x30mm-c-pcm-1c/p/MLB2126332422) |
 | Connector | 1.25 mm JST/MX 2-pin (recommended, swap the battery without soldering) |
 | Case | `hardware/3d/` — base + bezel, black PLA |
 | Strap | 22 mm, held by M2 screws on the lugs |
