@@ -1,0 +1,9 @@
+# PlatformIO / ESP-IDF (gerados na compilação)
+.pio/
+build/
+firmware/sdkconfig.*
+!firmware/sdkconfig.defaults
+# editor
+.vscode/
+*.swp
+.DS_Store

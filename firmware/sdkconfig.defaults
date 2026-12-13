@@ -1,0 +1,36 @@
+# ---- base exigida pelo Arduino como componente do ESP-IDF ----
+CONFIG_AUTOSTART_ARDUINO=y
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ARDUINO_LOOP_STACK_SIZE=8192
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESP_TASK_WDT=y
+CONFIG_ESP_TASK_WDT_PANIC=n
+
+# ---- gerenciamento de energia: sono leve automático ----
+CONFIG_PM_ENABLE=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+CONFIG_FREERTOS_IDLE_TIME_BEFORE_SLEEP=3
+
+# ---- Bluetooth: só o controlador (o NimBLE-Arduino traz o próprio "host") ----
+CONFIG_BT_ENABLED=y
+CONFIG_BT_CONTROLLER_ONLY=y
+# o controlador dorme entre as conversas com o celular, sem perder a conexão
+CONFIG_BT_CTRL_MODEM_SLEEP=y
+CONFIG_BT_CTRL_MODEM_SLEEP_MODE_1=y
+# relógio de baixo consumo: a placa não tem cristal de 32 kHz. O oscilador RC de
+# 150 kHz é impreciso demais e o celular não conectava; o 8MD256 (8 MHz / 256 =
+# ~31 kHz) é o interno recomendado para o Bluetooth dormir sem cristal.
+CONFIG_BT_CTRL_LPCLK_SEL_RTC_SLOW=y
+# CONFIG_ESP32S3_RTC_CLK_SRC_INT_RC is not set
+CONFIG_ESP32S3_RTC_CLK_SRC_INT_8MD256=y
+
+# ---- Wi-Fi (usado só na sincronização) ----
+CONFIG_ESP32_WIFI_STATIC_RX_BUFFER_NUM=6
+CONFIG_ESP32_WIFI_DYNAMIC_RX_BUFFER_NUM=16
+
+# ---- mbedTLS: o WiFiClientSecure do Arduino exige as cifras PSK ----
+CONFIG_MBEDTLS_PSK_MODES=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_PSK=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_DHE_PSK=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_ECDHE_PSK=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_RSA_PSK=y
